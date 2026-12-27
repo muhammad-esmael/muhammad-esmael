@@ -1,5 +1,13 @@
-## Hi there 👋
 
+# Muhammad Esmael
+
+Supply & Procurement chez Safqat (Paris).
+D’origine libyenne, je parle français et arabe.
+
+Je m’intéresse au sourcing, à l’énergie et aux échanges commerciaux
+entre l’Europe et la région MENA.
+
+- LinkedIn : https://www.linkedin.com/in/muhammad-esmael
 <!--
 **muhammad-esmael/muhammad-esmael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
